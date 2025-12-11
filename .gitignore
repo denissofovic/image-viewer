@@ -6,7 +6,7 @@
 *.dll
 *.dylib
 
-snake
+iviewer
 
 .DS_Store
 .AppleDouble
@@ -18,5 +18,4 @@ snake
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 build/
