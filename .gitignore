@@ -7,6 +7,7 @@
 *.dylib
 
 iviewer
+image.ppm
 
 .DS_Store
 .AppleDouble
